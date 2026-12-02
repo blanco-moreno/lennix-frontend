@@ -45,8 +45,8 @@ importers:
         specifier: ^20.2.1
         version: 20.2.1(@types/react@19.2.7)(react@19.2.3)
       react-error-boundary:
-        specifier: ^6.1.2
-        version: 6.1.2(react@19.2.3)
+        specifier: ^6.1.6
+        version: 6.1.6(@types/react@19.2.7)(react@19.2.3)
       react-hook-form:
         specifier: ^7.92.0
         version: 7.92.0(@types/react@19.2.7)(react@19.2.3)
@@ -3189,10 +3189,14 @@ packages:
       '@types/react':
         optional: true
 
-  react-error-boundary@6.1.2:
-    resolution: {integrity: sha512-3DpCr5HVdZ0caUjYE/kIHBEJN0mNP3ZCgf16c48uJ5TbWjorKVp+YG8W3XqlJ7vJAVNw6wNIImyPXmFydwmyng==}
+  react-error-boundary@6.1.6:
+    resolution: {integrity: sha512-CDXPnXDGyFIbkwaaJ6u+xgsRmJhSi6YdgUDW1vnyKHfXp1a9pfAlM+ZET2CDu80/A+8iRcmXN0NSY9BCCoWP5A==}
     peerDependencies:
+      '@types/react': ^18.0.0 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
 
   react-hook-form@7.92.0:
     resolution: {integrity: sha512-O5ILyY5fYHN7N13Pfxpe55KboyNFsJdM03BHpshQkClJd8raugiAUGY7VjifITrfhVxyx81ko25azXCoayhf1w==}
@@ -7333,9 +7337,11 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.2.7
 
-  react-error-boundary@6.1.2(react@19.2.3):
+  react-error-boundary@6.1.6(@types/react@19.2.7)(react@19.2.3):
     dependencies:
       react: 19.2.3
+    optionalDependencies:
+      '@types/react': 19.2.7
 
   react-hook-form@7.92.0(@types/react@19.2.7)(react@19.2.3):
     dependencies:
