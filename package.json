@@ -89,7 +89,7 @@
     "msw": "^2.14.6",
     "node-fetch": "^3.3.2",
     "playwright-bdd": "^9.2.1",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.35",
     "prettier": "^3.10.1",
     "serve": "^14.2.8",
     "typescript": "^5.9.3",
