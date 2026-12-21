@@ -86,7 +86,7 @@
     "husky": "^9.1.7",
     "jsdom": "^29.1.1",
     "lint-staged": "^17.7.0",
-    "msw": "^2.14.6",
+    "msw": "^2.15.0",
     "node-fetch": "^3.3.2",
     "playwright-bdd": "^9.2.1",
     "postcss": "^8.5.35",
