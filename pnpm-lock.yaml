@@ -15,8 +15,8 @@ importers:
         specifier: ^11.14.0
         version: 11.14.0(@types/react@19.2.7)(react@19.2.3)(supports-color@10.2.2)
       '@hookform/resolvers':
-        specifier: ^7.0.8
-        version: 7.0.8(@standard-schema/spec@1.1.0)(ajv@8.18.0)(class-transformer@0.5.1)(react-hook-form@7.94.0(@types/react@19.2.7)(react@19.2.3))(zod@4.6.7)
+        specifier: ^7.0.24
+        version: 7.0.24(@standard-schema/spec@1.1.0)(ajv@8.18.0)(class-transformer@0.5.1)(react-hook-form@7.94.0(@types/react@19.2.7)(react@19.2.3))(zod@4.6.7)
       '@reduxjs/toolkit':
         specifier: 2.11.2
         version: 2.11.2(react-redux@9.3.1(@types/react@19.2.7)(react@19.2.3)(redux@5.0.1))(react@19.2.3)
@@ -672,8 +672,8 @@ packages:
   '@formatjs/intl@4.1.9':
     resolution: {integrity: sha512-Pulbo0Z14FLESaMWsCFNyITMAGmuC+JZN5/IRnDDH+tcEr8YJJMzW2+PnLfr+FYiwlC7883W7xrhM89gTz/q8A==}
 
-  '@hookform/resolvers@7.0.8':
-    resolution: {integrity: sha512-44+R4PUy3MWIBJR4sOjW0bZaz+H81k26urkTYeXAvEa8h45ueHrvQpZR/96iyLOobL6/yO0BJTaRPwwyDlL1/A==}
+  '@hookform/resolvers@7.0.24':
+    resolution: {integrity: sha512-GwnBel9/XgCl5+TkeVDhQjTdsuXpyRdSw7GTbcLyGIxoTo/9Fg2FMzAFXn34Qk1JHWC0v0QxuS7ZAtj61qEJPA==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       '@vinejs/vine': ^2.0.0 || ^3.0.0 || ^4.0.0
@@ -686,7 +686,7 @@ packages:
       class-validator: '>=0.12.0'
       computed-types: ^1.0.0
       effect: ^4.0.0
-      fluentvalidation-ts: ^3.0.0
+      fluentvalidation-ts: ^3.0.0 || ^4.0.0 || ^5.0.0
       fp-ts: ^2.7.0
       io-ts: ^2.0.0
       joi: ^17.0.0 || ^18.0.0
@@ -4522,7 +4522,7 @@ snapshots:
       '@formatjs/icu-messageformat-parser': 3.5.7
       intl-messageformat: 11.2.4
 
-  '@hookform/resolvers@7.0.8(@standard-schema/spec@1.1.0)(ajv@8.18.0)(class-transformer@0.5.1)(react-hook-form@7.94.0(@types/react@19.2.7)(react@19.2.3))(zod@4.6.7)':
+  '@hookform/resolvers@7.0.24(@standard-schema/spec@1.1.0)(ajv@8.18.0)(class-transformer@0.5.1)(react-hook-form@7.94.0(@types/react@19.2.7)(react@19.2.3))(zod@4.6.7)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.94.0(@types/react@19.2.7)(react@19.2.3)
