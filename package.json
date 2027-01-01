@@ -41,7 +41,7 @@
     "@emotion/react": "^11.14.0",
     "@hookform/resolvers": "^7.0.24",
     "@reduxjs/toolkit": "2.11.2",
-    "@tanstack/react-table": "^8.21.3",
+    "@tanstack/react-table": "^9.3.8",
     "async-mutex": "^0.5.0",
     "date-fns": "^4.4.0",
     "lucide-react": "^1.16.0",
